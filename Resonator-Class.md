@@ -1,0 +1,1 @@
+This page discusses how to use the Resonator class.
