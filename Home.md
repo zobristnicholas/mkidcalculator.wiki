@@ -7,6 +7,6 @@ There are five different abstract data types used in this code which are all rel
 
 ![IO layout](https://github.com/zobristnicholas/mkidcalculator/blob/master/docs/io.png)
 
-- The **Sweep** class holds and manipulates data from many resonators, each with their own **Resonator** class. 
-- Each resonator can have many **Loop** classes which represent IQ loops at different powers, temperatures, and field values. 
-- A given loop may also have multiple **Noise** or **Pulse** classes which represent noise or pulse data taken at different frequencies on that loop.
+- The [**Sweep**](https://github.com/zobristnicholas/mkidcalculator/wiki/Sweep-Class) class holds and manipulates data from many resonators, each with their own [**Resonator**](https://github.com/zobristnicholas/mkidcalculator/wiki/Resonator-Class) class. 
+- Each resonator can have many [**Loop**](https://github.com/zobristnicholas/mkidcalculator/wiki/Loop-Class) classes which represent IQ loops at different powers, temperatures, and field values. 
+- A given loop may also have multiple [**Noise**](https://github.com/zobristnicholas/mkidcalculator/wiki/Noise-Class) or [**Pulse**](https://github.com/zobristnicholas/mkidcalculator/wiki/Pulse-Class) classes which represent noise or pulse data taken at different frequencies on that loop.
