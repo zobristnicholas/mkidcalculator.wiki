@@ -45,7 +45,7 @@ resonator = mc.Resonator.from_file("sweep_config.mat", data=mc.io.legacy_resonat
 loop = mc.Loop.from_file("sweep_config.mat", data=mc.io.LegacyLoop, channel=0, index=(0, 0, 0))
 noise = mc.Noise.from_file("sweep_config.mat", data=mc.io.LegacyNoise, channel=0, index=(0, 0, 0), on_res=True)
 noise = mc.Noise.from_file("pulse_config.mat", data=mc.io.LegacyNoise, channel=0)  # for noise from pulse data sets
-pulse = mc.Pulse.from_file("pulse_config.mat", data=mc.io.legacy_sweep)
+pulse = mc.Pulse.from_file("pulse_config.mat", data=mc.io.LegacyPulse)
 ```
 Here, the ```channel``` keyword argument picks the resonator, and ```index``` chooses the (temperature, attenuation, number). See the docstrings of the legacy data objects for more info on loading options.
 
