@@ -50,6 +50,11 @@ A nonlinear fit can be done using the best loop fit so far (presumably linear) a
 ```python
 mc.experiments.nonlinear_fit(io_object, label="my fit label")
 ```
+### Power Fit
+A fit can be done by using the best fits from nearby powers as a starting guess.
+```python
+mc.experiments.power_fit(io_object, label="my fit label")
+```
 ### Temperature Fit
 A fit can be done by using the best fits from nearby temperatures as a starting guess.
 ```python
