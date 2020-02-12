@@ -11,6 +11,8 @@ A resonator consists of a number of loop objects. This class contains methods us
 
 * **f_center:** the median frequency of all of the loop.f_center frequencies in **loops**
 
+* **sweep:** a reference to the sweep that this resonator belongs to if it has been set
+
 # Useful Methods
 * **add_loops():** Safely add ```mkidcalculator.Loop``` objects to the resonator after the resonator is created.
 
