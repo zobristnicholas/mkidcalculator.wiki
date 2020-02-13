@@ -1,5 +1,7 @@
 This page discusses how to fit resonator loops to a particular model. Custom models may be used by supplying them via the ```model``` keyword argument where applicable, but only one loop model is supplied with the package. The fitting is done using the [_lmfit_](https://lmfit.github.io/lmfit-py/) python module.
 
+To see a full example checkout the [loop fitting notebook](https://github.com/zobristnicholas/mkidcalculator/blob/master/examples/loop_fitting.ipynb).
+
 ```python
 import mkidcalculator as mc
 from matplotlib import pyplot as plt
