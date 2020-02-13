@@ -42,7 +42,7 @@ To maintain backwards compatibility, data taken using the old Matlab Sweep GUI d
  ```python
 sweep = mc.Sweep.from_file("sweep_config.mat", data=mc.io.legacy_sweep)
 resonator = mc.Resonator.from_file("sweep_config.mat", data=mc.io.legacy_resonator)
-loop = mc.Loop.from_file("sweep_config.mat", data=mc.io.LegacyLoop, channel=0, index=(0, 0, 0))
+loop = mc.Loop.from_file("sweep_config.mat", data=mc.io.LegacyLoop, channel=0, index=(0, 0))
 noise = mc.Noise.from_file("sweep_config.mat", data=mc.io.LegacyNoise, channel=0, index=(0, 0, 0), on_res=True)
 noise = mc.Noise.from_file("pulse_config.mat", data=mc.io.LegacyNoise, channel=0)  # for noise from pulse data sets
 pulse = mc.Pulse.from_file("pulse_config.mat", data=mc.io.LegacyPulse)
