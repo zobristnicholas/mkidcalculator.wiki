@@ -1,4 +1,4 @@
-This page discusses how to analyze noise data. The main objective here is to measure the power spectral density of the noise in the phase and amplitude directions.
+This page discusses the main steps in analyzing noise data. The main objective here is to measure the power spectral density of the noise in the phase and amplitude directions. To see a full demonstration, check out the [noise decomposition notebook example](https://github.com/zobristnicholas/mkidcalculator/blob/master/examples/noise_decomposition.ipynb).
 
 ## Coordinate Transformation
 First we must perform a coordinate transformation to turn I and Q traces into phase and amplitude traces. Transforming the data requires the noise object to be associated with a loop object. This happens automatically when loaded in by most methods, but the loop can be specifically set with ```noise.loop = loop```.
