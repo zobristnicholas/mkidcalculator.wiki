@@ -8,7 +8,7 @@ from matplotlib import pyplot as plt
 ## S<sub>21</sub> Model
 The default model class is ```mc.models.S21```, which describes a single pole resonator with additional parameters for the baseline transmission, phase offset, cable delay, and resonator nonlinearity.
 
-### Useful methods
+### Useful Methods
 * **model:** Evaluates the model at different frequencies from a set of fit parameters.
 * **guess:** Guesses a set of good starting fit parameters from a set of data and determines which parameters to vary.  
 Useful Options:
